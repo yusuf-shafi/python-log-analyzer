@@ -1,0 +1,8 @@
+cat > sample.log << 'EOF'
+2025-12-14 10:02:11 INFO Boot sequence started
+2025-12-14 10:02:12 WARN Sensor read delay detected
+2025-12-14 10:02:13 ERROR Failed to connect to service
+2025-12-14 10:02:14 INFO Retrying connection
+2025-12-14 10:02:20 TIMEOUT Request timed out after 5000ms
+2025-12-14 10:02:25 ERROR Exception occurred in handler: ValueError
+EOF
